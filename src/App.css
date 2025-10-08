@@ -4,8 +4,9 @@ body {
 }
 
 .status {
-  margin-bottom: 10px;
+  margin-bottom: 20px;
   font-weight: bold;
+  font-size: 28px; /* bigger status text */
 }
 
 .board-row:after {
@@ -16,15 +17,17 @@ body {
 
 .square {
   background: #fff;
-  border: 1px solid #999;
+  border: 2px solid #333;
   float: left;
-  font-size: 24px;
+  font-size: 60px;     /* bigger X and O */
   font-weight: bold;
-  line-height: 34px;
-  height: 34px;
-  width: 34px;
+  line-height: 120px;  /* vertically centers the text */
+  height: 120px;       /* bigger square height */
+  width: 120px;        /* bigger square width */
   text-align: center;
   cursor: pointer;
+  border-radius: 10px; /* rounded corners */
+  transition: background-color 0.2s;
 }
 
 .square:focus {
@@ -35,8 +38,10 @@ body {
 .game {
   display: flex;
   flex-direction: row;
+  align-items: flex-start;
 }
 
 .game-info {
-  margin-left: 20px;
+  margin-left: 40px;   /* more spacing from board */
+  font-size: 18px;
 }
