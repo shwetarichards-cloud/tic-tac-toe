@@ -16,7 +16,7 @@ body {
 }
 
 .square {
-  background: #fff;
+  background: #9a3333ff;
   border: 2px solid #333;
   float: left;
   font-size: 60px;     /* bigger X and O */
